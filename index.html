@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Người Đua Diều</title>
+    <style>
+        body{
+            margin:0;
+            font-family:"Segoe UI", serif;
+            background: linear-gradient(180deg,#7a1f1f,#b33a2b,#f2b705);
+            color:#fff7e6;
+        }
+        .container{
+            max-width:1000px;
+            margin:40px auto;
+            padding:30px;
+        }
+        h1{
+            text-align:center;
+            letter-spacing:2px;
+            margin-bottom:10px;
+            color:#ffe08a;
+        }
+        .author{
+            text-align:center;
+            opacity:0.9;
+            margin-bottom:40px;
+        }
+        .top{
+            display:grid;
+            grid-template-columns:300px 1fr;
+            gap:30px;
+            margin-bottom:30px;
+        }
+        .cover img{
+            width:100%;
+            border-radius:16px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.5);
+            animation: floatBook 4s ease-in-out infinite;
+        }
+
+        @keyframes floatBook{
+            0%{ transform: translateY(0); }
+            50%{ transform: translateY(-12px); }
+            100%{ transform: translateY(0); }
+        }
+
+        /* hover zoom */
+        .cover img:hover{
+            transform: scale(1.05);
+            transition: 0.4s ease;
+        }
+
+        /* diều bay */
+        .kite{
+            position: fixed;
+            top: 20%;
+            left: -120px;
+            width: 100px;
+            opacity: 0.9;
+            animation: flyKite 18s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes flyKite{
+            0%{ left:-120px; top:30%; }
+            50%{ top:15%; }
+            100%{ left:110%; top:35%; }
+        }
+            50%{ transform: translateY(-12px); }
+            100%{ transform: translateY(0); }
+        }
+        .card{
+            background:rgba(255,215,120,0.12);
+            backdrop-filter:blur(6px);
+            border-radius:18px;
+            padding:24px;
+            margin-bottom:24px;
+            box-shadow:0 8px 20px rgba(0,0,0,0.35);
+        }
+        .card h2{
+            margin-top:0;
+            margin-bottom:12px;
+            color:#ffd36a;
+        }
+        .card p{
+            line-height:1.7;
+            font-size:16px;
+            color:#fff4dc;
+        }
+        .quote{
+            font-style:italic;
+            border-left:4px solid #ffcc4d;
+            padding-left:14px;
+            margin-bottom:10px;
+        }
+        footer{
+            text-align:center;
+            margin-top:40px;
+            font-size:14px;
+            opacity:0.85;
+            color:#ffe8b0;
+        }
+        @media(max-width:768px){
+            .top{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img class="kite" src="https://cdn-icons-png.flaticon.com/512/616/616490.png" alt="kite">
+    <div class="container">
+        <h1>NGƯỜI ĐUA DIỀU</h1>
+        <div class="author">Tác giả: Khaled Hosseini</div>
+
+        <div class="top">
+            <div class="cover">
+                <img src="sach.jpg" alt="Bìa sách Người Đua Diều">
+            </div>
+            <div class="card">
+                <h2>📘 Tóm tắt nội dung</h2>
+                <p>
+                    “Người đua diều” kể về Amir – một cậu bé lớn lên tại Afghanistan, và Hassan – con trai người hầu trong gia đình,
+                    cũng là người bạn trung thành nhất của Amir. Trong một cuộc thi thả diều, Hassan bị làm nhục khi cố bảo vệ
+                    chiếc diều chiến thắng cho Amir, nhưng Amir đã hèn nhát bỏ rơi bạn mình. Nhiều năm sau, Amir quay về quê hương
+                    để đối diện quá khứ và tìm cách chuộc lại lỗi lầm.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>💭 Cảm nhận cá nhân</h2>
+            <p>
+                Cuốn sách mang lại cảm giác vừa day dứt vừa sâu sắc. Amir là nhân vật không hoàn hảo, nhưng rất đời và chân thật.
+                Hassan khiến người đọc xúc động bởi sự hiền lành, trong sáng và lòng trung thành tuyệt đối.
+                Tác phẩm nhắc nhở rằng chỉ khi dám đối diện sai lầm, con người mới thực sự trưởng thành.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>✨ Trích dẫn hay</h2>
+            <p class="quote">“Vì cậu, ngàn lần rồi.”</p>
+            <p class="quote">“Luôn luôn có một con đường để làm lại.”</p>
+            <p class="quote">“Quá khứ có thể đau đớn, nhưng bạn có thể học hỏi từ nó.”</p>
+        </div>
+
+        <div class="card">
+            <h2>⭐ Thông tin thú vị</h2>
+            <p>
+                • Đây là tiểu thuyết đầu tay của Khaled Hosseini.<br>
+                • Sách từng đứng đầu danh sách bán chạy quốc tế.<br>
+                • Được chuyển thể thành phim điện ảnh năm 2007.<br>
+                • Phản ánh văn hóa và lịch sử Afghanistan.
+            </p>
+        </div>
+
+        <footer>
+            © 2025 | Trang giới thiệu sách Người Đua Diều
+        </footer>
+    </div>
+</body>
+</html>
